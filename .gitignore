@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+.venv/
+venv/
+bigdata-venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Data
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+# Airflow
+airflow/logs/
+airflow/.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+airflow/config/airflow.cfg
